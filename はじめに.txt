@@ -1,0 +1,19 @@
+NAGOYA NIGHT MORNING FEST - WEBSITE STARTER
+
+このZIPには以下が入っています。
+- index.html
+- style.css
+- script.js
+- assets/nagoya-night-morning-logo.png
+
+使い方:
+1. ZIPを解凍
+2. 4項目をGitHubリポジトリの最上位にアップロード
+3. 既存ファイルがあれば置き換えてCommit changes
+4. GitHub Pagesの公開反映を待つ
+
+ガチャ:
+- ?from=sleeve を付けたQR専用URLからアクセスすると自動抽選します。
+- 店舗情報はデモ用サンプルです。本番公開前に実在店舗の情報へ差し替えてください。
+
+画像・Google Fontsは外部配信を使用します。
